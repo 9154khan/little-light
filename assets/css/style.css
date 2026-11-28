@@ -178,9 +178,10 @@ textarea:focus-visible {
 }
 
 h1 {
+    font-family: var(--font-heading);
     font-size: clamp(42px, 9vw, 85px);
     line-height: 1.08;
-    font-weight: 300;
+    font-weight: 400;
     letter-spacing: -2px;
 }
 
@@ -364,7 +365,7 @@ h1 span {
     margin: 25px 0;
     font-family: var(--font-heading);
     font-size: clamp(35px, 7vw, 65px);
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.2;
 }
 
@@ -440,7 +441,7 @@ h1 span {
     margin-bottom: 12px;
     font-family: var(--font-heading);
     font-size: clamp(24px, 6vw, 32px);
-    font-weight: 400;
+    font-weight: 500;
 }
 
 .thank-you-card > p {
@@ -500,6 +501,7 @@ h1 span {
     border-radius: var(--radius-full);
     background: var(--gradient-button);
     color: var(--color-white);
+    font-family: var(--font-primary);
     font-size: 14px;
     font-weight: 600;
     letter-spacing: 0.3px;
@@ -545,6 +547,7 @@ h1 span {
     border-radius: var(--radius-full);
     background: rgba(255, 255, 255, 0.45);
     color: var(--color-card-text);
+    font-family: var(--font-primary);
     font-size: 14px;
     font-weight: 600;
     transition: var(--transition-fast);
