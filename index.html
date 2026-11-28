@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#100e25">
+    <meta name="description" content="A little place filled with warmth, kindness and reminders of how special you are.">
+
+    <title>A Little Light for You ♡</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+    <div class="stars" id="stars"></div>
+    <div class="clouds" id="clouds"></div>
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <main id="app">
+
+        <section class="welcome" id="welcome">
+            <div class="moon">☾</div>
+
+            <p class="small-text">
+                A LITTLE SOMETHING FOR YOU
+            </p>
+
+            <h1>
+                A little light<br>
+                <span>for you</span>
+            </h1>
+
+            <p class="message">
+                If today feels a little heavy,<br>
+                let this little place remind you<br>
+                how special you are.
+            </p>
+
+            <button id="startButton">
+                Open your little world ♡
+            </button>
+
+            <p class="footer">
+                made with a little love ✨
+            </p>
+        </section>
+
+        <section class="quote-screen" id="quoteScreen" aria-hidden="true">
+            <div class="quote-content">
+
+                <div class="heart">♡</div>
+
+                <p class="small-text">
+                    A LITTLE REMINDER
+                </p>
+
+                <div class="progress-container">
+                    <span id="storyProgress">01 / 05</span>
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                </div>
+
+                <h2 id="quoteText">
+                    You are doing better than you think.
+                </h2>
+
+                <p class="quote-subtitle" id="quoteSubtitle">
+                    Take a breath. You don't have to figure everything out today.
+                </p>
+
+                <button id="nextQuote">
+                    Another little reminder ✧
+                </button>
+
+                <button id="personalMessage">
+                    A little message for you ♡
+                </button>
+
+                <p class="footer">
+                    you matter more than you know ♡
+                </p>
+
+            </div>
+        </section>
+
+        <section class="personal-screen" id="personalScreen" aria-hidden="true">
+
+            <div class="personal-content">
+
+                <p class="small-text">
+                    FROM MY HEART
+                </p>
+
+                <h2>
+                    A little note<br>
+                    <span>for you</span>
+                </h2>
+
+                <p id="personalText">
+                    I hope you remember how precious you are, even on the days when you don't feel it.
+                </p>
+
+                <button id="thankYouButton">
+                    One last thing ✧
+                </button>
+
+            </div>
+
+        </section>
+
+      
+<div class="thank-you-popup" id="thankYouPopup" aria-hidden="true">
+    <div class="thank-you-card" role="dialog" aria-modal="true" aria-labelledby="thankYouHeading">
+
+        <div class="pink-cloud">
+            ☁️
+            <span>♡</span>
+        </div>
+
+        <h2 id="thankYouHeading">One little question ♡</h2>
+
+        <p id="thankYouText">
+            Would you like to tell me something? I'd love to hear from you.
+        </p>
+
+        <form id="visitorMessageForm" action="https://formspree.io/f/xkjravrj" method="POST">
+
+            <textarea
+                name="message"
+                id="visitorMessage"
+                placeholder="Write your message here... ♡"
+                rows="5"
+                required
+            ></textarea>
+
+            <input type="hidden" name="_subject" value="A Little Light for You - New Message">
+
+            <button type="submit" id="sendMessageButton">
+                Send Message ♡
+            </button>
+
+            <p id="formMessage" aria-live="polite"></p>
+        </form>
+
+        <p class="thank-you-sign">With a little love, always ♡</p>
+
+        <button type="button" id="closePopup">
+            Close ♡
+        </button>
+
+    </div>
+</div>
+
+
+    </main>
+
+    <script type="module" src="assets/js/app.js"></script>
+
+</body>
+</html>

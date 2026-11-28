@@ -1,0 +1,394 @@
+
+@media (min-width: 901px) {
+    .welcome-content,
+    .quote-content,
+    .personal-content {
+        width: min(90%, 680px);
+    }
+
+    .welcome-content h1 {
+        font-size: clamp(3rem, 5vw, 5rem);
+    }
+
+    .quote-content {
+        padding: 45px 55px;
+    }
+
+    .quote-content #quoteText {
+        font-size: clamp(1.8rem, 3vw, 2.5rem);
+    }
+
+    .personal-content {
+        padding: 50px 60px;
+    }
+
+    .thank-you-card {
+        width: min(90%, 520px);
+    }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+    .welcome-content,
+    .quote-content,
+    .personal-content {
+        width: min(90%, 620px);
+    }
+
+    .welcome-content h1 {
+        font-size: clamp(2.6rem, 6vw, 4rem);
+    }
+
+    .quote-content,
+    .personal-content {
+        padding: 35px 30px;
+    }
+
+    .quote-content #quoteText {
+        font-size: clamp(1.5rem, 3.5vw, 2rem);
+    }
+
+    .thank-you-card {
+        width: min(90%, 480px);
+        padding: 35px 28px;
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome-content,
+    .quote-content,
+    .personal-content {
+        width: calc(100% - 32px);
+        max-width: 440px;
+    }
+
+    .welcome-content {
+        padding: 20px 10px;
+    }
+
+    .welcome-content .moon {
+        transform: scale(.85);
+        margin-bottom: 12px;
+    }
+
+    .welcome-content h1 {
+        font-size: clamp(2.1rem, 10vw, 3.2rem);
+        line-height: 1.15;
+    }
+
+    .welcome-content .message {
+        font-size: 1rem;
+        line-height: 1.6;
+        padding: 0 8px;
+    }
+
+    .welcome-content .small-text,
+    .quote-content .small-text,
+    .personal-content .small-text {
+        font-size: .7rem;
+        letter-spacing: 2px;
+    }
+
+    .quote-content {
+        padding: 28px 20px;
+    }
+
+    .quote-content .heart {
+        font-size: 2rem;
+        margin-bottom: 12px;
+    }
+
+    .quote-content #quoteText {
+        font-size: clamp(1.35rem, 6vw, 1.8rem);
+        line-height: 1.4;
+    }
+
+    .quote-content #quoteSubtitle {
+        font-size: .95rem;
+        line-height: 1.6;
+    }
+
+    .quote-content button,
+    .welcome-content button,
+    .personal-content button {
+        max-width: 100%;
+        font-size: .9rem;
+        padding: 13px 22px;
+    }
+
+    .progress-container {
+        margin-bottom: 22px;
+    }
+
+    .personal-content {
+        padding: 30px 22px;
+    }
+
+    .personal-content h2 {
+        font-size: clamp(2rem, 8vw, 2.8rem);
+        line-height: 1.2;
+    }
+
+    .personal-content #personalText {
+        font-size: .98rem;
+        line-height: 1.7;
+    }
+
+    .thank-you-card {
+        width: calc(100% - 32px);
+        max-width: 420px;
+        padding: 30px 22px;
+    }
+
+    .thank-you-card h2 {
+        font-size: clamp(1.8rem, 8vw, 2.5rem);
+    }
+
+    .thank-you-card p {
+        font-size: .95rem;
+        line-height: 1.6;
+    }
+
+    .rating-stars {
+        gap: 7px;
+    }
+
+    .rating-stars button {
+        font-size: 1.8rem;
+    }
+
+    .footer {
+        font-size: .7rem;
+        padding: 0 12px;
+    }
+
+    .cloud {
+        max-width: 45vw;
+    }
+}
+
+@media (max-width: 380px) {
+    .welcome-content h1 {
+        font-size: 2.1rem;
+    }
+
+    .quote-content {
+        padding: 22px 16px;
+    }
+
+    .quote-content #quoteText {
+        font-size: 1.3rem;
+    }
+
+    .quote-content #quoteSubtitle {
+        font-size: .88rem;
+    }
+
+    .personal-content {
+        padding: 24px 16px;
+    }
+
+    .personal-content #personalText {
+        font-size: .9rem;
+    }
+
+    .thank-you-card {
+        padding: 24px 17px;
+    }
+
+    .rating-stars button {
+        font-size: 1.6rem;
+    }
+}
+
+@media (max-height: 650px) {
+    .welcome-content,
+    .quote-content,
+    .personal-content {
+        padding-top: 18px;
+        padding-bottom: 18px;
+    }
+
+    .welcome-content .moon {
+        transform: scale(.7);
+        margin-bottom: 4px;
+    }
+
+    .welcome-content h1 {
+        font-size: clamp(2rem, 6vh, 3rem);
+        margin-top: 5px;
+        margin-bottom: 8px;
+    }
+
+    .welcome-content .message {
+        font-size: .9rem;
+        line-height: 1.4;
+    }
+
+    .quote-content .heart {
+        font-size: 1.6rem;
+        margin-bottom: 6px;
+    }
+
+    .quote-content #quoteText {
+        font-size: clamp(1.25rem, 4vh, 1.8rem);
+        line-height: 1.3;
+    }
+
+    .quote-content #quoteSubtitle {
+        font-size: .85rem;
+        line-height: 1.4;
+        margin-top: 8px;
+    }
+
+    .progress-container {
+        margin-top: 12px;
+        margin-bottom: 14px;
+    }
+
+    .personal-content h2 {
+        font-size: clamp(1.8rem, 5vh, 2.5rem);
+        margin-top: 8px;
+        margin-bottom: 10px;
+    }
+
+    .personal-content #personalText {
+        font-size: .88rem;
+        line-height: 1.45;
+    }
+
+    .thank-you-card {
+        padding: 22px 25px;
+    }
+
+    .thank-you-card h2 {
+        font-size: 1.8rem;
+    }
+
+    .thank-you-card p {
+        font-size: .85rem;
+        line-height: 1.45;
+    }
+
+    .thank-you-card .rating {
+        margin-top: 12px;
+    }
+
+    .rating-stars button {
+        font-size: 1.6rem;
+    }
+
+    .footer {
+        font-size: .65rem;
+    }
+}
+
+@media (max-height: 500px) {
+    .welcome-content,
+    .quote-content,
+    .personal-content {
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .welcome-content .moon {
+        transform: scale(.5);
+        margin: -10px 0;
+    }
+
+    .welcome-content h1 {
+        font-size: 1.8rem;
+        margin: 4px 0;
+    }
+
+    .welcome-content .message {
+        font-size: .8rem;
+        line-height: 1.3;
+    }
+
+    .quote-content .heart {
+        font-size: 1.3rem;
+        margin: 0;
+    }
+
+    .quote-content #quoteText {
+        font-size: 1.2rem;
+        line-height: 1.2;
+    }
+
+    .quote-content #quoteSubtitle {
+        font-size: .75rem;
+        line-height: 1.3;
+    }
+
+    .progress-container {
+        margin: 8px 0;
+    }
+
+    .personal-content h2 {
+        font-size: 1.6rem;
+        margin: 5px 0;
+    }
+
+    .personal-content #personalText {
+        font-size: .78rem;
+        line-height: 1.3;
+    }
+
+    .thank-you-card {
+        padding: 15px 20px;
+    }
+
+    .thank-you-card h2 {
+        font-size: 1.5rem;
+    }
+
+    .thank-you-card p {
+        font-size: .75rem;
+        line-height: 1.3;
+    }
+
+    .thank-you-card .rating {
+        margin-top: 8px;
+    }
+
+    .rating-stars button {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 600px) and (max-height: 650px) {
+    .thank-you-popup.show .thank-you-card {
+        transform: translateY(0) scale(.88);
+    }
+}
+
+@media (max-height: 450px) {
+    .thank-you-popup.show .thank-you-card {
+        transform: translateY(0) scale(.75);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+html,
+body {
+    overflow: hidden !important;
+    width: 100%;
+    height: 100%;
+    overscroll-behavior: none;
+}
+
+#app {
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+}
